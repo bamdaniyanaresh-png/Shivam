@@ -1,0 +1,10 @@
+*.jks
+*.keystore
+local.properties
+.gradle/
+build/
+*.apk
+LICENSE.private-backup
+local.properties
+.gradle/
+build/

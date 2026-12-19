@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Shivam</string>
+    <string name="app_owner">Naresh</string>
+    <string name="control_service_label">Shivam Controls</string>
+    <string name="control_service_description">Lets the Shivam app, only while you have switched Phone control ON and approved a session, read the screen of apps you allow and tap, type and scroll in them on your behalf. Payments, banking, SMS, password fields and Settings are blocked. You can turn this off at any time.</string>
+</resources>

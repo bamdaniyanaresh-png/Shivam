@@ -1,0 +1,5 @@
+-dontwarn okhttp3.**
+-keep class com.shivam.ai.ai.** { *; }
+-keepattributes Signature
+-keep class com.shivam.ai.web.SearchResult { *; }
+-keep class com.shivam.ai.data.** { *; }
