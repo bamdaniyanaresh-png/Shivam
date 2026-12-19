@@ -1,11 +1,13 @@
-Third-party software notices for Shivam (Copyright (c) 2026 Naresh)
+# Third-party notices
 
-Joyride (source supplied as joyride-main.zip)
-Shivam's phone-control feature (accessibility-based screen reading, tap/type/scroll, keyguard and sensitive-window
-blocking, on-screen stop control) is modelled on the approach used in Joyride, and its configuration and gesture/text
-handling patterns follow Joyride's. Joyride is licensed under the MIT License, reproduced below as required.
+Shivam includes work based in part on ideas and implementation patterns from Joyride.
 
-------------------------------------------------------------------------
+The phone-control feature in Shivam uses an Android Accessibility Service for screen reading and user-approved actions such as tapping, typing and scrolling. Its approach to accessibility handling, gesture and text input, and protection of sensitive screens was informed by Joyride.
+
+Joyride is distributed under the MIT License. The required license notice is included below.
+
+---
+
 MIT License
 
 Copyright (c) 2026 Thomas Dimson and contributors
